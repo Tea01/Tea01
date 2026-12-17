@@ -20,10 +20,10 @@ From January 2027 I'm a visiting researcher at TU/e in Eindhoven, writing my mas
 - **[Alumni career dashboard](https://teashkurti.com/#work/sabanci)** for Sabancı University: Python and pandas clean and match thousands of records, RapidFuzz handles the names, Flask and Chart.js show the results.
 - **[Ask Tea](https://teashkurti.com/#work/ask-tea):** the AI assistant on my website, built on the Claude API, with sources, signed replies and rate limits.
 
+The code for these projects is private for now.
+
 ## Research
 
 [Strategic Price Optimization](https://doi.org/10.1007/978-3-031-70924-1_15), a Springer chapter on machine learning for e-commerce pricing
-
-I build with Claude Code. The code for these projects is private for now.
 
 [teashkurti.com](https://teashkurti.com) | [LinkedIn](https://www.linkedin.com/in/teashkurti/) | [contact@teashkurti.com](mailto:contact@teashkurti.com)
