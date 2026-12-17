@@ -9,14 +9,21 @@
 
 # Tea Shkurti
 
-I lead three development teams at Drupart in Istanbul, about twenty people, and I'm the main client contact for around forty live web platforms.
+I build AI and data tools, mostly in Python and JavaScript. I'm an AI R&D Engineer at Drupart in Istanbul.
 
 From January 2027 I'm a visiting researcher at TU/e in Eindhoven, writing my master's thesis on LLM agents for manufacturing. My question: when the plan breaks on a factory floor, can an AI agent help someone decide what to do next?
 
-**Try it:** [stop a robot and choose the new plan](https://teashkurti.com/#floor), a simulation with invented orders
+## What I've built
 
-**Read it:** [Strategic Price Optimization](https://doi.org/10.1007/978-3-031-70924-1_15), my Springer chapter on machine learning for e-commerce pricing
+- **[When a robot stops](https://teashkurti.com/#floor):** a factory simulation in the browser. It tries every possible schedule and lets you choose the new plan.
+- **[Alumni career dashboard](https://teashkurti.com/#work/sabanci)** for Sabancı University: Python and pandas clean and match thousands of records, RapidFuzz handles the names, Flask and Chart.js show the results.
+- **[Ask Tea](https://teashkurti.com/#work/ask-tea):** the AI assistant on my website, built on the Claude API, with sources, signed replies and rate limits.
+- **Megical World:** my control system for a crew of Claude agents, with run budgets, a kill switch and changes that only I can approve.
 
-Most of my code is private, because it belongs to clients or to products still in development.
+## Research
+
+[Strategic Price Optimization](https://doi.org/10.1007/978-3-031-70924-1_15), a Springer chapter on machine learning for e-commerce pricing
+
+I build with Claude Code. The code for these projects is private for now.
 
 [teashkurti.com](https://teashkurti.com) | [LinkedIn](https://www.linkedin.com/in/teashkurti/) | [contact@teashkurti.com](mailto:contact@teashkurti.com)
